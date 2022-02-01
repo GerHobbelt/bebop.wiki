@@ -52,6 +52,6 @@ fn main() {
 }
 ```
 
-Pro-tip: Check out the `owned` module which is generated and is behind a feature flag. If you enable `bebop-owned-all` or the appropriate namespace flag (only if you generated with a namespace) you can then access versions of all Records which do not borrow the data but simply take ownership/clone the data. These can be useful if you want to use bebop types throughout your codebase and not just for serialization.
+Pro-tip: Check out the `owned` module which is generated behind a feature flag. If you enable `bebop-owned-all` or the appropriate namespace flag (only if you generated with a namespace) you can then access versions of all Records which do not borrow the data but simply take ownership/clone the data. These can be useful if you want to use bebop types throughout your codebase and not just for serialization.
 
 That should be enough to get you kick-started. Checkout the crate docs for the runtime [here](https://docs.rs/bebop/2.3.0/bebop/) and pay extra close attention to the [`Record`](https://docs.rs/bebop/2.3.0/bebop/trait.Record.html) trait which is the main bebop sterilization definition.
