@@ -1,5 +1,3 @@
-# RPC
-
 Use Bebop to define RPC interfaces and communication using Bebop-serialize data!
 
 Bebop RPC is a transport-agnostic, code-generation system designed to integrate tightly with Bebop
@@ -10,6 +8,8 @@ covers roughly 90% of use cases.
 
 *At the time of writing, this is only supported for Rust but support for TS, C#, and C++ are
 planned*.
+
+You can see more information about the original plans and current status in [#177](https://github.com/RainwayApp/bebop/issues/177).
 
 ## Features
 - Transport agnostic: Can easily be built to run on TCP, UDP, Websockets, IPC, Channels, ...;
