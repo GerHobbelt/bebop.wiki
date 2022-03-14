@@ -133,7 +133,7 @@ There are four main components in the Rust implementation:
 - Router: The glue that connects the local, remote, and the transport. You need one of these for
 each transport connection.
 
-- Transport: How datagrams get sent/received. Client-side load balancing may optionally be built
+- TransportProtocol: How datagrams get sent/received. Client-side load balancing may optionally be built
 into this component or compression or encryption and so on. Responsible for gracefully handling
 reconnects in the event of issues.
 
