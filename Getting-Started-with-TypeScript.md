@@ -59,3 +59,5 @@ Uint8Array(20) [
   105, 101,  2,  28,  0,   0
 ]
 ```
+
+**Warning:** To improve efficiency, bebop uses a shared serialization space, so encode will overwrite the last encoded data as the return is just a slice view into the internal buffer. This means you need to make copies using `new Uint8Array(MyType.encode(myObj))` if the resulting buffer needs to be long-lived.
