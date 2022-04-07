@@ -6,7 +6,7 @@ data schemas and reduce boilerplate and potential implementation discrepancies.
 The focus is on speed and flexibility. To achieve this we have kept a simple feature set which
 covers roughly 90% of use cases.
 
-*At the time of writing, this is only supported for Rust but support for TS, C#, and C++ are
+*At the time of writing, this is only supported for Rust and TypeScript but support for C#, and C++ are
 planned*.
 
 You can see more information about the original plans and current status in [#177](https://github.com/RainwayApp/bebop/issues/177).
