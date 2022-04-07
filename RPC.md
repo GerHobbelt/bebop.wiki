@@ -177,6 +177,6 @@ a reliable transport without deadlines/timeouts.
 ### Rust
 
 There is an example that we use for testing which can be found in the
-[laboratory](https://github.com/RainwayApp/bebop/blob/rpc-rust-runtime/Laboratory/Rust/functionality-testing/src/rpc.rs).
+[laboratory](https://github.com/RainwayApp/bebop/blob/rpc/Laboratory/Rust/functionality-testing/src/rpc.rs).
 This includes documentation about oddities of using the `handlers` macro and also an example of
 writing against the un-modified, callback version.
