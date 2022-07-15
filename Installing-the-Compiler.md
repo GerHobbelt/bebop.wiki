@@ -2,7 +2,6 @@
 
 ```sh
 bash -c "$(curl https://bebop.sh)"
-bebopc --version
 ```
 
 # npm Package
