@@ -1,3 +1,9 @@
+# Shell (Unix)
+
+```sh
+bash -c "$(curl https://bebop.sh)"
+```
+
 # npm Package
 You can install the Bebop compiler from npm, either globally to make bebopc available on your PATH, or locally to a node package for use in npm scripts.
 
