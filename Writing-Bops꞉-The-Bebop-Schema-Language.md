@@ -45,9 +45,9 @@ A `const` definition defines a single typed value. You can't refer to these valu
 Currently, valid `const` types are: boolean, integers, floats (including `inf`, `-inf`, `nan`), strings, and GUIDs.
 
 ### Enum
-An `enum` defines a type that acts as a wrapper around `uint32`, with certain named constants, each having a corresponding underlying integer value. It is used much like an `enum` in C.
+An `enum` defines a type that acts as a wrapper around an integer type (defaults to `uint32`), with certain named constants, each having a corresponding underlying integer value. It is used much like an `enum` in C.
 
-> The syntax is: `enum Flavor { Vanilla = 1; Chocolate = 2; Mint = 3; }`.
+> The syntax is: `enum Flavor: uint8 { Vanilla = 1; Chocolate = 2; Mint = 3; }`.
 > 
 > * Unlike in C, all constants must be explicitly given an integer literal value.
 >
