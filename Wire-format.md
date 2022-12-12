@@ -10,7 +10,7 @@ Floating point numbers are also little-endian, encoded in the usual [IEEE 754](h
 
 A `bool` is encoded as a single byte: either `00` (representing false) or `01` (representing true).
 
-Enum values are encoded by their underlying integer value. (If you define `enum Flavor { Chocolate = 2; }` then the value _Chocolate_ is encoded as `02 00 00 00`. If you define `enum Color: uint16 { Blue = 3; }` then the value _Blue_ is encoded as `03 00`.)
+Enum values are encoded by their underlying integer value. (If you define `enum Flavor { Chocolate = 2; }` then the value _Chocolate_ is encoded as `02 00 00 00`, because the default underlying type is `uint32`. If you define `enum Color: uint16 { Blue = 3; }` then the value _Blue_ is encoded as `03 00`.)
 
 ### Arrays
 Arrays (`T[]`) are encoded as a `uint32` number of members, followed by that many encodings of `T` concatenated together.
