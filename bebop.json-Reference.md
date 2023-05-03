@@ -63,8 +63,8 @@ Example:
 Settings for the watch mode in bebopc.
 
 Each watch option is optional and can include the following properties:
-- `excludeFiles`: (optional) Remove a list of files from the watch mode's processing.
-- `excludeDirectories`: (optional) Remove a list of directories from the watch process.
+- `excludeFiles`: (optional) Remove a list of files from the watch mode's processing. Supports globbing.
+- `excludeDirectories`: (optional) Remove a list of directories from the watch process. Supports globbing.
 
 Example:
 ```json
