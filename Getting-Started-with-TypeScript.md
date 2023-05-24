@@ -5,7 +5,6 @@ mkdir bebop-example
 cd bebop-example
 npm init -y
 npm install -D typescript
-npm install @types/node
 tsc --init --target esnext
 ```
 
