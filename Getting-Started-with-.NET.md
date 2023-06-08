@@ -2,7 +2,7 @@
 - .NET Framework 4.7.2
 - .NET Framework 4.8
 - .NET Core 3.1
-- .NET 5
+- .NET 5+
 
 # Install the Runtime
 To install the Bebop .NET runtime you can use the following command in the Package Manager Console:
