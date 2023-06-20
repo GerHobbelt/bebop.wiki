@@ -59,12 +59,12 @@ The JSON-Over-Bebop format supports the following type tags:
 ```json
 {
   "a_bigInt": {
-    "\#btype": 4,
+    "#btype": 4,
     "value": "123456789123456789"
   },
   "a_map": {
-    "\#btype": 1,
-    "\#ktype": 8,
+    "#btype": 1,
+    "#ktype": 8,
     "value": {
       "key1": "value1",
       "key2": "value2"
